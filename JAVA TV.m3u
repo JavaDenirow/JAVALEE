@@ -69,7 +69,7 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/6589
 #EXTINF:-1 tvg-id="TV BRASIL" tvg-name="TV BRASIL HD" tvg-logo="https://i.postimg.cc/9QTjtpXL/TV%20BRASIL.png" group-title="CANAIS ABERTOS",TV BRASIL HD
 https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
 
-#EXTINF:-1 tvg-id="ISTV São Paulo" tvg-name="ISTV HD" tvg-logo="https://i.postimg.cc/qq5dQDCY/ISTV.png" group-title="CANAIS ABERTOS",ISTV HD
+#EXTINF:-1 tvg-id="ISTV HD" tvg-name="ISTV HD" tvg-logo="https://i.postimg.cc/qq5dQDCY/ISTV.png" group-title="CANAIS ABERTOS",ISTV HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/6519
 
 #EXTINF:-1 tvg-id="TV CULTURA" tvg-name="TV CULTURA HD" tvg-logo="https://i.postimg.cc/W1rP6npK/TV%20CULTURA.png" group-title="CANAIS ABERTOS",TV CULTURA HD
@@ -84,7 +84,7 @@ https://5a1c76baf08c0.streamlock.net/tbc/tbc/chunklist.m3u8
 #EXTINF:-1 tvg-id="GAZETA" tvg-name="GAZETA" tvg-logo="https://i.postimg.cc/1zh8b6Bg/TV-GAZETA.png" group-title="CANAIS ABERTOS",TV GAZETA HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/954
 
-#EXTINF:-1 tvg-id="redeminas.br" tvg-name="REDE MINAS HD" tvg-logo="https://i.postimg.cc/GhkWgS9B/REDE-MINAS.png" group-title="CANAIS ABERTOS",REDE MINAS HD
+#EXTINF:-1 tvg-id="REDE MINAS HD" tvg-name="REDE MINAS HD" tvg-logo="https://i.postimg.cc/GhkWgS9B/REDE-MINAS.png" group-title="CANAIS ABERTOS",REDE MINAS HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1233
 
 #EXTINF:-1 tvg-id="tv.parana.turismo" tvg-name="TV PARANÁ TURISMO HD" tvg-logo="https://i.postimg.cc/sDpkH01J/TV-PARANA-TURISMO.png" group-title="CANAIS ABERTOS",TV PARANÁ TURISMO HD
@@ -480,7 +480,7 @@ https://cdn-sp2.satlabscloud.com.br/TRUTV_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6k
 #EXTINF:-1 tvg-id="ARTE 1 HD" tvg-name="ARTE 1 HD" tvg-logo="https://i.postimg.cc/GpFdrjZ4/ARTE1.png" group-title="VARIEDADES",ARTE 1 HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/21
 
-#EXTINF:-1 tvg-id="DISCOVERY HOME&amp;HEALTH HD" tvg-name="DISCOVERY HOME & HEALTH HD" tvg-logo="https://i.postimg.cc/MTtwfpZ6/DISCOVERY-H-H.png" group-title="VARIEDADES",DISCOVERY HOME & HEALTH HD
+#EXTINF:-1 tvg-id="DISCOVERY HOME&HEALTH HD" tvg-name="DISCOVERY HOME & HEALTH HD" tvg-logo="https://i.postimg.cc/MTtwfpZ6/DISCOVERY-H-H.png" group-title="VARIEDADES",DISCOVERY HOME & HEALTH HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/211
 
 #EXTINF:-1 tvg-id="E!" tvg-name="E!" tvg-logo="https://i.postimg.cc/TwQx5325/E.png" group-title="VARIEDADES",E!
@@ -627,7 +627,7 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1750
 ##########################
 
 
-#EXTINF:-1 tvg-id="tooncast.br" tvg-name="TOONCAST HD" tvg-logo="https://i.postimg.cc/rF7krbTP/TOONCAST.png" group-title="INFANTIL E DESENHOS 24H",TOONCAST HD
+#EXTINF:-1 tvg-id="TOONCAST HD" tvg-name="TOONCAST HD" tvg-logo="https://i.postimg.cc/rF7krbTP/TOONCAST.png" group-title="INFANTIL E DESENHOS 24H",TOONCAST HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/929
 
 #EXTINF:-1 tvg-id="retrocartoon.br" tvg-name="RETRÔ CARTOON" tvg-logo="https://i.postimg.cc/FsjMCn1d/RETRO-CARTOON.png" group-title="INFANTIL E DESENHOS 24H",RETRÔ CARTOON
@@ -1912,7 +1912,7 @@ https://cdn-sp2.satlabscloud.com.br/REDE_VIDA_HD/index.m3u8?token=Mw3YKkujzIi9hY
 #EXTINF:-1 tvg-id="CANÇÃO NOVA HD" tvg-name="TV CANÇÃO NOVA HD" tvg-logo="https://i.postimg.cc/j5RKj7TV/CANCAO-NOVA.png" group-title="RELIGIOSOS",TV CANÇÃO NOVA HD
 https://cdn-sp2.satlabscloud.com.br/CANCAO_NOVA_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
 
-#EXTINF:-1 tvg-id="APARECIDA HD" tvg-name="TV APARECIDA HD" tvg-logo="https://i.postimg.cc/RhFWV9zy/TV-APARECIDA.png" group-title="RELIGIOSOS",TV APARECIDA HD
+#EXTINF:-1 tvg-id="TV APARECIDA HD" tvg-name="TV APARECIDA HD" tvg-logo="https://i.postimg.cc/RhFWV9zy/TV-APARECIDA.png" group-title="RELIGIOSOS",TV APARECIDA HD
 https://cdn-sp2.satlabscloud.com.br/TV_APARECIDA_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
 
 #EXTINF:-1 tvg-id="TV Pai Eterno HD" tvg-name="TV PAI ETERNO HD" tvg-logo="https://i.postimg.cc/8Ph2Xnsd/TV-PAI-ETERNO.png" group-title="RELIGIOSOS",TV PAI ETERNO HD
