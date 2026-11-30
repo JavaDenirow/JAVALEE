@@ -559,19 +559,19 @@ https://video04.logicahost.com.br/isonata/isonata/chunklist_w65777454.m3u8
 http://168.205.87.198:8555/live/1347/123456/341.m3u8
 
 #EXTINF:-1 tvg-id="Urban Series" tvg-name="URBAN SÉRIES HD" tvg-logo="https://i.postimg.cc/d0Phgd6r/URBAN-SERIES.png" group-title="CORTESIA",URBAN SÉRIES HD
-https://cdn-sp2.satlabscloud.com.br/URBAN_SERIES/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
+http://gerenciar.vivatele.com:80/viva_padrao/viva2384/110.m3u8
 
 #EXTINF:-1 tvg-id="Urban Drive" tvg-name="URBAN DRIVE HD" tvg-logo="https://i.postimg.cc/sDXLBHSr/URBAN-DRIVE.png" group-title="CORTESIA",URBAN DRIVE HD
-https://cdn-sp2.satlabscloud.com.br/URBAN_DRIVE/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
+http://gerenciar.vivatele.com:80/viva_padrao/viva2384/106.m3u8
 
 #EXTINF:-1 tvg-id="Urban Movie" tvg-name="URBAN MOVIES HD" tvg-logo="https://i.postimg.cc/W4Ldxr8k/URBAN-MOVIES.png" group-title="CORTESIA",URBAN MOVIES HD
-https://cdn-sp2.satlabscloud.com.br/URBAN_MOVIES/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
+http://gerenciar.vivatele.com:80/viva_padrao/viva2384/108.m3u8
 
 #EXTINF:-1 tvg-id="Urban Kids" tvg-name="URBAN KIDS HD" tvg-logo="https://i.postimg.cc/MG2ngR5f/URBAN%20KIDS.png" group-title="CORTESIA",URBAN KIDS HD
-https://cdn-sp2.satlabscloud.com.br/URBAN_KIDS/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
+http://gerenciar.vivatele.com:80/viva_padrao/viva2384/105.m3u8
 
 #EXTINF:-1 tvg-id="Urban Travel" tvg-name="URBAN TRAVEL HD" tvg-logo="https://i.postimg.cc/CKTR9D7b/URBAN-TRAVEL.png" group-title="CORTESIA",URBAN TRAVEL HD
-https://cdn-sp2.satlabscloud.com.br/URBAN_TRAVEL/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
+http://gerenciar.vivatele.com:80/viva_padrao/viva2384/111.m3u8
 
 #EXTINF:-1 tvg-id="Urban Turbo" tvg-name="URBAN TURBO HD" tvg-logo="https://i.postimg.cc/0NRzhmnY/URBAN-TURBO.png" group-title="CORTESIA",URBAN TURBO HD
 https://cdn-sp2.satlabscloud.com.br/URBAN_TURBO/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
