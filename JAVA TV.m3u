@@ -447,23 +447,23 @@ http://168.205.87.198:8555/live/1347/123456/307.m3u8
 #EXTINF:-1 tvg-id="Adrenalina Pura TV" tvg-name="ADRENALINA PURA TV HD" tvg-logo="https://i.postimg.cc/NjrZ6bSt/ADRENALINA-PURA-TV-2.png" group-title="FILMES E SÉRIES 24H",ADRENALINA PURA TV HD
 https://amg00740-sofa-amg00740c7-tcl-us-7126.playouts.now.amagi.tv/1080p-pt-cc/index.m3u8
 
-#EXTINF:-1 tvg-id="Runtime" tvg-name="RUNTIME AÇÃO" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME AÇÃO
-https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8
+#EXTINF:-1 tvg-id="Runtime" tvg-name="RUNTIME CINEMA" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME CINEMA
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7389
 
-#EXTINF:-1 tvg-id="runtimecinema.br" tvg-name="RUNTIME CINEMA" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME CINEMA
-https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8
+#EXTINF:-1 tvg-id="Runtime Ação" tvg-name="RUNTIME AÇÃO" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME AÇÃO
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7386
 
-#EXTINF:-1 tvg-id="runtimecomedia.br" tvg-name="RUNTIME COMÉDIA" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME COMÉDIA
-https://run-rc-br.otteravision.com/run/rc_br/rc_br_720.m3u8
+#EXTINF:-1 tvg-id="Runtime Comédia" tvg-name="RUNTIME COMÉDIA" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME COMÉDIA
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7391
 
-#EXTINF:-1 tvg-id="runtimefamilia.br" tvg-name="RUNTIME FAMÍLIA" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME FAMÍLIA
-https://run-rufb.otteravision.com/run/rufb/rufb_720.m3u8
+#EXTINF:-1 tvg-id="Runtime Família" tvg-name="RUNTIME FAMÍLIA" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME FAMÍLIA
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7387
 
-#EXTINF:-1 tvg-id="runtimeromance.br" tvg-name="RUNTIME ROMANCE" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME ROMANCE
-https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8
+#EXTINF:-1 tvg-id="Runtime Romance" tvg-name="RUNTIME ROMANCE" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME ROMANCE
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7388
 
-#EXTINF:-1 tvg-id="runtimecrime.br" tvg-name="RUNTIME CRIME" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME CRIME
-https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8
+#EXTINF:-1 tvg-id="Runtime Crime" tvg-name="RUNTIME CRIME" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME CRIME
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7390
 
 #EXTINF:-1 tvg-id="tvseries.br" tvg-name="TV SÉRIES HD" tvg-logo="https://i.postimg.cc/gkvCtBrH/TV-SERIES.png" group-title="FILMES E SÉRIES 24H",TV SÉRIES HD
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
