@@ -1,10 +1,8 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/marcoshimselfxd/EPG-Scrapper-BR/refs/heads/main/epg.xml"
 
-
 ##########################
 # CANAIS ABERTOS
 ##########################
-
 
 #EXTINF:-1 tvg-id="Globo Rio HD" tvg-name="TV GLOBO RJ HD" tvg-logo="https://i.postimg.cc/bwbY4src/TV-GLOBO-RJ.png" group-title="CANAIS ABERTOS",TV GLOBO RJ HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1054
@@ -105,11 +103,9 @@ http://170.83.49.66:8083/CANALDOBOIHD/index.m3u8
 #EXTINF:-1 tvg-id="TV Câmara" tvg-name="TV CÂMARA HD" tvg-logo="https://i.postimg.cc/qvndXLBD/TV%20CAMARA.png" group-title="CANAIS ABERTOS",TV CÂMARA HD
 http://168.205.87.198:8555/live/1347/123456/295.m3u8
 
-
 ##########################
 # FILMES
 ##########################
-
 
 #EXTINF:-1 tvg-id="AMC" tvg-name="AMC HD" tvg-logo="https://i.postimg.cc/KYSxdWsk/AMC.png" group-title="FILMES",AMC HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1807
@@ -186,11 +182,9 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1710
 #EXTINF:-1 tvg-id="TNT" tvg-name="TNT HD" tvg-logo="https://i.postimg.cc/s2dMbSmx/TNT.png" group-title="FILMES",TNT HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1625
 
-
 ##########################
 # SÉRIES
 ##########################
-
 
 #EXTINF:-1 tvg-id="A&amp;E" tvg-name="A&E HD" tvg-logo="https://i.postimg.cc/g0Fmf7tC/A-E.png" group-title="SÉRIES",A&E HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/4
@@ -228,10 +222,10 @@ https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/3000.m3u8
 #EXTINF:-1 tvg-id="Warner Channel" tvg-name="WARNER CHANNEL HD" tvg-logo="https://i.postimg.cc/W4vc9kh1/WARNER.png" group-title="SÉRIES"",WARNER CHANNEL HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1001
 
-
 ##########################
 # ESPORTES
 ##########################
+
 #EXTINF:-1 tvg-id="SporTV" tvg-name="MOSAÍCO SPORTV HD" tvg-logo="https://i.postimg.cc/fT508BNG/MOSAICO-SPORTV.png" group-title="ESPORTES",MOSAÍCO SPORTV HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/6608
 
@@ -298,11 +292,9 @@ https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="Fuel TV" tvg-name="FUEL TV HD" tvg-logo="https://i.postimg.cc/zvBrCY3T/FUEL%20TV.png" group-title="ESPORTES",FUEL TV HD
 https://cdn-sp2.satlabscloud.com.br/FUEL_TV/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
 
-
 ##########################
 # PREMIERE
 ##########################
-
 
 #EXTINF:-1 tvg-id="Premiere" tvg-name="PREMIERE HD" tvg-logo="https://i.postimg.cc/zDt5JvPn/PREMIERE.png" group-title="PREMIERE",PREMIERE HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1640
@@ -327,7 +319,6 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/700
 
 #EXTINF:-1 tvg-id="Premiere 8" tvg-name="PREMIERE 8 HD" tvg-logo="https://i.postimg.cc/zDt5JvPn/PREMIERE.png" group-title="PREMIERE",PREMIERE 8 HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/2013
-
 
 ##########################
 # ESPORTES PPV
@@ -381,11 +372,9 @@ http://12.proximidade112.top:80/123456/654321/152572.m3u8
 #EXTINF:-1 tvg-id="Paramount+ 4" tvg-name="PARAMOUNT PLUS 4" tvg-logo="https://i.postimg.cc/90nj1g70/PARAMOUNT.png" group-title="ESPORTES PPV",PARAMOUNT PLUS 4
 http://45.185.11.126:8000/play/a0aq/index.m3u8
 
-
 ##########################
 # DOCUMETÁRIOS
 ##########################
-
 
 #EXTINF:-1 tvg-id="Animal Planet" tvg-name="ANIMAL PLANET HD" tvg-logo="https://i.postimg.cc/VNQm3hHC/ANIMAL-PLANET.png" group-title="DOCUMENTÁRIOS",ANIMAL PLANET HD
 http://170.83.16.50/ANIMAL_PLANET/index.m3u8
@@ -417,11 +406,9 @@ http://45.185.15.154:9080/stream/56/index.m3u8
 #EXTINF:-1 tvg-id="Futura" tvg-name="TV FUTURA HD" tvg-logo="https://i.postimg.cc/fRXhjKW6/TV%20FUTURA.png" group-title="DOCUMENTÁRIOS",TV FUTURA HD
 http://168.205.87.198:8555/live/1347/123456/280.m3u8
 
-
 ##########################
 # FILMES E SÉRIES 24H
 ##########################
-
 
 #EXTINF:-1 tvg-id="playpocafilmes.br" tvg-name="PLAYPOCA FILMES HD" tvg-logo="https://i.postimg.cc/25kcQGTD/PLAYPOCA-FILMES.png" group-title="FILMES E SÉRIES 24H",PLAYPOCA FILMES HD
 http://168.205.87.198:8555/live/1347/123456/326.m3u8
@@ -468,11 +455,9 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7390
 #EXTINF:-1 tvg-id="tvseries.br" tvg-name="TV SÉRIES HD" tvg-logo="https://i.postimg.cc/gkvCtBrH/TV-SERIES.png" group-title="FILMES E SÉRIES 24H",TV SÉRIES HD
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 
-
 ##########################
 # VARIEDADES
 ##########################
-
 
 #EXTINF:-1 tvg-id="Adult Swim" tvg-name="ADULT SWIM" tvg-logo="https://i.postimg.cc/LsK2rW0R/ADULT-SWIM.png" group-title="VARIEDADES",ADULT SWIM
 https://cdn-sp2.satlabscloud.com.br/TRUTV_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
@@ -519,11 +504,9 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/6573
 #EXTINF:-1 tvg-id="Woohoo" tvg-name="WOOHOO HD" tvg-logo="https://i.postimg.cc/Pqjn6wPx/WOOHOO.png" group-title="VARIEDADES",WOOHOO HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1007
 
-
 ##########################
 # CORTESIA
 ##########################
-
 
 #EXTINF:-1 tvg-id="Hallo Movies" tvg-name="HALLO MOVIES HD" tvg-logo="https://i.postimg.cc/vm19MZTf/HALLO-MOVIES.png" group-title="CORTESIA",HALLO MOVIES HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7910
@@ -597,11 +580,9 @@ http://168.205.87.198:8555/live/1347/123456/341.m3u8
 #EXTINF:-1 tvg-id="xtremetv.br" tvg-name="XTREME TV HD" tvg-logo="https://i.postimg.cc/PfBDrs0M/XTREME-TV.png" group-title="CORTESIA",XTREME TV HD
 https://video11.logicahost.com.br/xtremetv/xtremetv/chunklist_w62046357.m3u8
 
-
 ##########################
 # ENTRETENIMENTO
 ##########################
-
 
 #EXTINF:-1 tvg-id="Multishow" tvg-name="MULTISHOW HD" tvg-logo="https://i.postimg.cc/MHF8t3Qx/MULTI%20SHOW.png" group-title="ENTRETENIMENTO"",MULTISHOW HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/602
@@ -639,11 +620,9 @@ http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8
 #EXTINF:-1 tvg-id="Music Box Brasil" tvg-name="MUSIC BOX BRAZIL HD" tvg-logo="https://i.postimg.cc/L8mXNfp2/MUSIC-BOX-BRAZIL.png" group-title="ENTRETENIMENTO",MUSIC BOX BRAZIL HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1750
 
-
 ##########################
 # INFANTIL E DESENHOS 24H
 ##########################
-
 
 #EXTINF:-1 tvg-id="Tooncast" tvg-name="TOONCAST HD" tvg-logo="https://i.postimg.cc/rF7krbTP/TOONCAST.png" group-title="INFANTIL E DESENHOS 24H",TOONCAST HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/929
@@ -672,11 +651,9 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1011
 #EXTINF:-1 tvg-id="Os Jetsons" tvg-name="OS JETSONS 24H" tvg-logo="https://i.postimg.cc/8kKD1cnM/OS%20JETSONS.png" group-title="INFANTIL E DESENHOS 24H",OS JETSONS 24H
 https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
 
-
 ##########################
 # NOTÍCIAS
 ##########################
-
 
 #EXTINF:-1 tvg-id="Globo News" tvg-name="GLOBO NEWS HD" tvg-logo="https://i.postimg.cc/Hnxgw1j0/GLOBO%20NEWS.png" group-title="NOTÍCIAS",GLOBO NEWS HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/373
@@ -688,7 +665,10 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/43
 https://sbtnews.maissbt.com/3.m3u8
 
 #EXTINF:-1 tvg-id="Times Exclusivo CNBC" tvg-name="TIMES BRASIL (CNBC) HD" tvg-logo="https://i.postimg.cc/kXLmbZCf/TIMES%20BRASIL%20CNBC.png" group-title="NOTÍCIAS",TIMES BRASIL (CNBC) HD
-https://cdn-sp2.satlabscloud.com.br/CNBC_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8011
+
+#EXTINF:-1 tvg-id="BM&amp;C News" tvg-name="BM&C NEWS HD" tvg-logo="https://i.postimg.cc/VNKrzV09/BM-C-NEWS.png" group-title="NOTÍCIAS",BM&C NEWS HD
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/6482
 
 #EXTINF:-1 tvg-id="Record News" tvg-name="RECORD NEWS HD" tvg-logo="https://i.postimg.cc/gkxprpf1/RECORD%20NEWS.png" group-title="NOTÍCIAS",RECORD NEWS HD
 https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8
@@ -699,26 +679,49 @@ http://168.205.87.198:8555/live/1347/123456/308.m3u8
 #EXTINF:-1 tvg-id="CNN Brasil" tvg-name="CNN BRASIL HD" tvg-logo="https://i.postimg.cc/PxKHv5Xg/CNN-BRASIL.png" group-title="NOTÍCIAS",CNN BRASIL HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/134
 
-#EXTINF:-1 tvg-id="CNN en Español HD" tvg-name="CNN ESPANHOL" tvg-logo="https://i.postimg.cc/1tXhj1J1/CNN-ESPANHOL.png" group-title="NOTÍCIAS",CNN ESPANHOL
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/141
+#EXTINF:-1 tvg-id="CNN Brasil Money" tvg-name="CNN MONEY" tvg-logo="https://i.postimg.cc/LX5KbFNK/CNN-INTERNACIONAL.png" group-title="NOTÍCIAS",CNN MONEY
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7401
 
-#EXTINF:-1 tvg-id="CNN International" tvg-name="CNN INTERNACIONAL" tvg-logo="https://i.postimg.cc/LX5KbFNK/CNN-INTERNACIONAL.png" group-title="NOTÍCIAS",CNN INTERNACIONAL
+##########################
+# MUNDO
+##########################
+
+#EXTINF:-1 tvg-id="BBC News" tvg-name="BBC NEWS" tvg-logo="https://i.postimg.cc/Jz2s24tW/BBC-NEWS.png" group-title="MUNDO",BBC NEWS
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8010
+
+#EXTINF:-1 tvg-id="Bloomberg TV" tvg-name="BLOOMBERG" tvg-logo="https://i.postimg.cc/Px1vDz6L/BLOOMBERG.png" group-title="MUNDO",BLOOMBERG
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8008
+
+#EXTINF:-1 tvg-id="CNN International" tvg-name="CNN INTERNACIONAL" tvg-logo="https://i.postimg.cc/LX5KbFNK/CNN-INTERNACIONAL.png" group-title="MUNDO",CNN INTERNACIONAL
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/145
 
-#EXTINF:-1 tvg-id="TV5 Monde" tvg-name="TV5 MONDE" tvg-logo="https://i.postimg.cc/DZ60qh0p/TV5-MONDE.png" group-title="NOTÍCIAS",TV5 MONDE
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8027
+#EXTINF:-1 tvg-id="CNN en Español HD" tvg-name="CNN ESPANHOL" tvg-logo="https://i.postimg.cc/1tXhj1J1/CNN-ESPANHOL.png" group-title="MUNDO",CNN ESPANHOL
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/141
 
-#EXTINF:-1 tvg-id="RAI International" tvg-name="RAI ITÁLIA" tvg-logo="https://i.postimg.cc/DZ60qh05/RAI-ITALIA.png" group-title="NOTÍCIAS",RAI ITÁLIA
-https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live_408.m3u8
-
-#EXTINF:-1 tvg-id="DW (Deutsche Welle)" tvg-name="DW ALEMANHA" tvg-logo="https://i.postimg.cc/SsdRW4RD/TV-DW.png" group-title="NOTÍCIAS",DW ALEMANHA
+#EXTINF:-1 tvg-id="DW (Deutsche Welle)" tvg-name="DW ALEMANHA" tvg-logo="https://i.postimg.cc/SsdRW4RD/TV-DW.png" group-title="MUNDO",DW ALEMANHA
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8015
 
+#EXTINF:-1 tvg-id="Eurochannel" tvg-name="EURO CHANNEL" tvg-logo="https://i.postimg.cc/Bnqv7fMg/EURO-CHANNEL.png" group-title="MUNDO",EURO CHANNEL
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1229
+
+#EXTINF:-1 tvg-id="France 24" tvg-name="FRANCE 24" tvg-logo="https://i.postimg.cc/RFdhcmhT/FRANCE-24H.png" group-title="MUNDO",FRANCE 24
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8016
+
+#EXTINF:-1 tvg-id="Rai Italia" tvg-name="RAI ITALIA" tvg-logo="https://i.postimg.cc/DZ60qh05/RAI-ITALIA.png" group-title="MUNDO",RAI ITALIA
+https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live_408.m3u8
+
+#EXTINF:-1 tvg-id="Rai News 24" tvg-name="RAI NEWS 24" tvg-logo="https://i.postimg.cc/x1NVfsp2/RAI-NEWS-24.png" group-title="MUNDO",RAI NEWS 24
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8013
+
+#EXTINF:-1 tvg-id="TV5 Monde" tvg-name="TV5 MONDE" tvg-logo="https://i.postimg.cc/DZ60qh0p/TV5-MONDE.png" group-title="MUNDO",TV5 MONDE
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8027
+
+#EXTINF:-1 tvg-id="TVE International" tvg-name="TVE INTERNACIONAL" tvg-logo="https://i.postimg.cc/yxwxxJHG/TVE-ESPANHA.png" group-title="MUNDO",TVE INTERNACIONAL
+http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8026
 
 ##########################
 # ADULTOS
 ##########################
-
 
 #EXTINF:-1 tvg-id="PlayBoy HD" tvg-name="PLAYBOY TV HD" tvg-logo="https://i.postimg.cc/rpM12f4M/PLAYBOY-TV.png" group-title="ADULTOS",PLAYBOY TV HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1695
@@ -738,11 +741,9 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/772
 #EXTINF:-1 tvg-id="Only Fans" tvg-name="ONLY FANS HD" tvg-logo="  group-title="ADULTOS",ONLY FANS HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/6527
 
-
 ##########################
 # JAVA FILMES 
 ##########################
-
 
 #EXTINF:-1 tvg-id="" tvg-name="RESGATE IMPLACÁVEL" tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/1w01rEQRYvIoSs5Is9cQDJhiUel.jpg" group-title="JAVA FILMES",RESGATE IMPLACÁVEL
 http://hubby.cx:80/movie/Pdsrv-vods/726216683528qroqv/803807.mp4
@@ -834,11 +835,9 @@ http://hubby.cx:80/movie/Pdsrv-vods/726216683528qroqv/648941.mp4
 #EXTINF:-1 tvg-id="" tvg-name="RESGATE SEM LIMITES" tvg-logo="http://gstaticontent.com/images/es8LNVHb9S91T4OHBN57nv24fFu_big.jpg" group-title="JAVA FILMES",RESGATE SEM LIMITES
 http://hubby.cx:80/movie/Pdsrv-vods/726216683528qroqv/649763.mp4
 
-
 ####################################
 # SÉRIES 24H // DOIS HOMENS E MEIO
 ####################################
-
 
 #EXTINF:-1 tvg-id="" tvg-name="DOIS HOMENS E MEIO S01 E01" tvg-logo="https://image.tmdb.org/t/p/w780/dPCv0RaOj2pRxZcUDOoqXFe7Pqn.jpg" group-title="SÉRIES 24H // DOIS HOMENS E MEIO",DOIS HOMENS E MEIO S01 E01
 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/7876.mp4
@@ -1623,11 +1622,9 @@ http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/8216.mp4
 #EXTINF:-1 tvg-id="" tvg-name="DOIS HOMENS E MEIO S12 E15" tvg-logo="https://image.tmdb.org/t/p/w780/dPCv0RaOj2pRxZcUDOoqXFe7Pqn.jpg" group-title="SÉRIES 24H // DOIS HOMENS E MEIO",DOIS HOMENS E MEIO S12 E15
 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/8217.mp4
 
-
 #####################################
 # SÉRIES 24H // BROOKLIN NINE NINE
 #####################################
-
 
 #EXTINF:-1 tvg-id="" tvg-name="BROOKLIN NINE NINE S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A3SymGlOHefSKbz1bCOz56moupS.jpg" group-title="SÉRIES 24H // BROOKLIN NINE NINE",BROOKLIN NINE NINE S01E01
 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43812.mp4
@@ -1918,11 +1915,9 @@ http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43991.mp4
 #EXTINF:-1 tvg-id="" tvg-name="BROOKLIN NINE NINE S08E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A3SymGlOHefSKbz1bCOz56moupS.jpg" group-title="SÉRIES 24H // BROOKLIN NINE NINE",BROOKLIN NINE NINE S08E10
 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/43992.mp4
 
-
 ##########################
 # RELIGIOSOS
 ##########################
-
 
 #EXTINF:-1 tvg-id="Rede Vida" tvg-name="TV REDE VIDA HD" tvg-logo="https://i.postimg.cc/nrQFMLCC/REDE-VIDA.png" group-title="RELIGIOSOS",TV REDE VIDA HD
 https://cdn-sp2.satlabscloud.com.br/REDE_VIDA_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
