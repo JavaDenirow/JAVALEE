@@ -5,7 +5,7 @@
 ##########################
 
 #EXTINF:-1 tvg-id="Globo Rio HD" tvg-name="TV GLOBO RJ HD" tvg-logo="https://i.postimg.cc/bwbY4src/TV-GLOBO-RJ.png" group-title="CANAIS ABERTOS",TV GLOBO RJ HD
-http://victus.top:80/user838136/tv134381/153631
+http://victus.top:80/user838136/tv134381/153705
 
 #EXTINF:-1 tvg-id="TV Rio Sul HD" tvg-name="TV RIO SUL RJ HD" tvg-logo="https://i.postimg.cc/cLYNMm4Z/TV-RIO-SUL.png" group-title="CANAIS ABERTOS",TV RIO SUL RJ HD
 http://victus.top:80/user838136/tv134381/153593
@@ -17,6 +17,9 @@ http://victus.top:80/user838136/tv134381/153607
 http://168.205.87.198:8555/live/1347/123456/282.m3u8
 
 #EXTINF:-1 tvg-id="Globo Belo Horizonte" tvg-name="TV INTEGRAÇÃO JF HD" tvg-logo="https://i.postimg.cc/y89zXPYC/TV%20INTEGRA%C3%87%C3%83O%20JF.png" group-title="CANAIS ABERTOS",TV INTEGRAÇÃO JF HD  
+http://victus.top:80/user838136/tv134381/153707
+
+#EXTINF:-1 tvg-id="Globo Belo Horizonte" tvg-name="TV INTEGRAÇÃO JF 2 HD" tvg-logo="https://i.postimg.cc/y89zXPYC/TV%20INTEGRA%C3%87%C3%83O%20JF.png" group-title="CANAIS ABERTOS",TV INTEGRAÇÃO JF 2 HD  
 http://victus.top:80/user838136/tv134381/153621
 
 #EXTINF:-1 tvg-id="Band RJ HD" tvg-name="BAND RJ HD" tvg-logo="https://i.postimg.cc/zfC85k9F/BAND-RJ-2.png" group-title="CANAIS ABERTOS",BAND RJ HD 
