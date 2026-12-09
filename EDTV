@@ -23,7 +23,7 @@ http://victus.top:80/user838136/tv134381/153707
 http://victus.top:80/user838136/tv134381/153621
 
 #EXTINF:-1 tvg-id="Band RJ HD" tvg-name="BAND RJ HD" tvg-logo="https://i.postimg.cc/zfC85k9F/BAND-RJ-2.png" group-title="CANAIS ABERTOS",BAND RJ HD 
-http://64.31.23.207:80/96795792/50165825/5721436.m3u8
+https://iptv.vivatele.com:443/live/viva_padrao/viva2384/3.m3u8
 
 #EXTINF:-1 tvg-id="Band RJ HD" tvg-name="BAND RJ HD 2" tvg-logo="https://i.postimg.cc/zfC85k9F/BAND-RJ-2.png" group-title="CANAIS ABERTOS",BAND RJ HD 2
 http://gerenciar.vivatele.com:80/viva_padrao/viva2384/3.m3u8
@@ -539,22 +539,19 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7911
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7907
 
 #EXTINF:-1 tvg-id="Urban Movie" tvg-name="URBAN MOVIES HD" tvg-logo="https://i.postimg.cc/W4Ldxr8k/URBAN-MOVIES.png" group-title="CORTESIA",URBAN MOVIES HD
-http://gerenciar.vivatele.com:80/viva_padrao/viva2384/108.m3u8
+http://200.194.238.229:8383/live/urbanmovies/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Urban Series" tvg-name="URBAN SÉRIES HD" tvg-logo="https://i.postimg.cc/d0Phgd6r/URBAN-SERIES.png" group-title="CORTESIA",URBAN SÉRIES HD
-http://gerenciar.vivatele.com:80/viva_padrao/viva2384/110.m3u8
+http://200.194.238.229:8383/live/urbanseries/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Urban Drive" tvg-name="URBAN DRIVE HD" tvg-logo="https://i.postimg.cc/sDXLBHSr/URBAN-DRIVE.png" group-title="CORTESIA",URBAN DRIVE HD
-http://gerenciar.vivatele.com:80/viva_padrao/viva2384/106.m3u8
+http://200.194.238.229:8383/live/urbanturbo/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Urban Kids" tvg-name="URBAN KIDS HD" tvg-logo="https://i.postimg.cc/MG2ngR5f/URBAN%20KIDS.png" group-title="CORTESIA",URBAN KIDS HD
-http://gerenciar.vivatele.com:80/viva_padrao/viva2384/105.m3u8
+http://200.194.238.229:8383/live/urbankids/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Urban Travel" tvg-name="URBAN TRAVEL HD" tvg-logo="https://i.postimg.cc/CKTR9D7b/URBAN-TRAVEL.png" group-title="CORTESIA",URBAN TRAVEL HD
-http://gerenciar.vivatele.com:80/viva_padrao/viva2384/111.m3u8
-
-#EXTINF:-1 tvg-id="Urban Turbo" tvg-name="URBAN TURBO HD" tvg-logo="https://i.postimg.cc/0NRzhmnY/URBAN-TURBO.png" group-title="CORTESIA",URBAN TURBO HD
-https://cdn-sp2.satlabscloud.com.br/URBAN_TURBO/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
+http://200.194.238.229:8383/live/urbantravel/playlist.m3u8
 
 #EXTINF:-1 tvg-id="adesso.br" tvg-name="ADESSO TV HD" tvg-logo="https://i.postimg.cc/SKFkwPtk/ADESSO-TV.png" group-title="CORTESIA",ADESSO TV HD
 https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/chunklist.m3u8
