@@ -544,6 +544,12 @@ http://200.194.238.229:8383/live/urbanmovies/playlist.m3u8
 #EXTINF:-1 tvg-id="Urban Series" tvg-name="URBAN SÉRIES HD" tvg-logo="https://i.postimg.cc/d0Phgd6r/URBAN-SERIES.png" group-title="CORTESIA",URBAN SÉRIES HD
 http://200.194.238.229:8383/live/urbanseries/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Urban retro" tvg-name="URBAN RETRÔ HD" tvg-logo="https://i.postimg.cc/k532L8s8/URBAN-RETRO.png" group-title="CORTESIA",URBAN RETRÔ HD
+http://200.194.238.229:8383/live/urbanretro/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Urban docs" tvg-name="URBAN DOCS HD" tvg-logo="https://i.postimg.cc/6QJ8FRc8/URBAN-DOCS.png" group-title="CORTESIA",URBAN DOCS HD
+http://200.194.238.229:8383/live/urbandocs/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Urban Drive" tvg-name="URBAN DRIVE HD" tvg-logo="https://i.postimg.cc/sDXLBHSr/URBAN-DRIVE.png" group-title="CORTESIA",URBAN DRIVE HD
 http://200.194.238.229:8383/live/urbanturbo/playlist.m3u8
 
