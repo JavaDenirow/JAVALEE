@@ -74,28 +74,22 @@ https://redebrasil.nuvemplay.live/hls/stream.m3u8
 http://victus.top:80/user838136/tv134381/152553
 
 #EXTINF:-1 tvg-id="IsTV" tvg-name="ISTV HD" tvg-logo="https://i.postimg.cc/qq5dQDCY/ISTV.png" group-title="CANAIS ABERTOS",ISTV HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/6519
-
-#EXTINF:-1 tvg-id="IsTV" tvg-name="ISTV HD" tvg-logo="https://i.postimg.cc/qq5dQDCY/ISTV.png" group-title="CANAIS ABERTOS",ISTV HD
-https://video10.logicahost.com.br/redeistv/redeistv/main_stream.m3u8
+https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Cultura.br" tvg-name="TV CULTURA HD" tvg-logo="https://i.postimg.cc/W1rP6npK/TV%20CULTURA.png" group-title="CANAIS ABERTOS",TV CULTURA HD
-http://victus.top:80/user838136/tv134381/152777
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 
 #EXTINF:-1 tvg-id="centraltv.br" tvg-name="CENTRAL TV HD" tvg-logo="https://i.postimg.cc/0Q9xNwvk/CENTRAL-TV.png" group-title="CANAIS ABERTOS",CENTRAL TV HD
 https://cdn.mbcbrasil.tv.br/rctv_web/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
-
-#EXTINF:-1 tvg-id="TBC.br" tvg-name="TV BRASIL CENTRAL TBC HD" tvg-logo="https://i.postimg.cc/RhG3Qhvy/TBC-LOGO.png" group-title="CANAIS ABERTOS",TV BRASIL CENTRAL TBC HD
-https://5a1c76baf08c0.streamlock.net/tbc/tbc/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="GAZETA" tvg-logo="https://i.postimg.cc/1zh8b6Bg/TV-GAZETA.png" group-title="CANAIS ABERTOS",TV GAZETA HD
 http://138.204.86.4:8080/GAZETA_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="REDE MINAS HD" tvg-logo="https://i.postimg.cc/GhkWgS9B/REDE-MINAS.png" group-title="CANAIS ABERTOS",REDE MINAS HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1233
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EParana.br" tvg-name="TV PARANÁ TURISMO HD" tvg-logo="https://i.postimg.cc/sDpkH01J/TV-PARANA-TURISMO.png" group-title="CANAIS ABERTOS",TV PARANÁ TURISMO HD
-http://200.189.113.201/hls/tve.m3u8
+https://aovivo.paranaeducativa.pr.gov.br/hls/tve.m3u8
 
 #EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="AMAZON SAT HD" tvg-logo="https://i.postimg.cc/bvcpK5Fs/AMAZON-SAT.png" group-title="CANAIS ABERTOS",AMAZON SAT HD
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
@@ -104,7 +98,7 @@ https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 https://video01.logicahost.com.br/tvpocos/tvpocos/chunklist_w1770778253.m3u8
 
 #EXTINF:-1 tvg-id="AgroMais.br" tvg-name="AGRO+" tvg-logo="https://i.postimg.cc/q7V49FZR/AGRO.png" group-title="CANAIS ABERTOS"",AGRO+
-https://cdn-sp2.satlabscloud.com.br/AGROMAIS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
+http://170.83.16.50/AGRO_MAIS/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalDoBoi.br" tvg-name="CANAL DO BOI HD" tvg-logo="https://i.postimg.cc/JnRmhkLd/CANAL-DO-BOI.png" group-title="CANAIS ABERTOS",CANAL DO BOI HD
 http://170.83.49.66:8083/CANALDOBOIHD/index.m3u8
@@ -226,7 +220,7 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1755
 https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/3000.m3u8
 
 #EXTINF:-1 tvg-id="Sony Emoçoês" tvg-name="SONY ONE EMOÇÕES HD" tvg-logo="https://i.postimg.cc/26zxRSgk/SONY-ONE.png" group-title="SÉRIES",SONY ONE EMOÇÕES HD
-https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/3000.m3u8
+https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WarnerChannel.br" tvg-name="WARNER CHANNEL HD" tvg-logo="https://i.postimg.cc/W4vc9kh1/WARNER.png" group-title="SÉRIES"",WARNER CHANNEL HD
 http://79.127.238.228:14647
@@ -334,7 +328,7 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/2013
 ##########################
 
 #EXTINF:-1 tvg-id="Cazetv.br" tvg-name="CAZÉ TV HD" tvg-logo="https://i.postimg.cc/tT9ygxb9/CAZE-TV.png" group-title="ESPORTES PPV",CAZÉ TV HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/6508
+https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Cazetv.br" tvg-name="CAZÉ TV 1 HD" tvg-logo="https://i.postimg.cc/tT9ygxb9/CAZE-TV.png" group-title="ESPORTES PPV",CAZÉ TV 1 HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/6509
@@ -435,7 +429,7 @@ https://video01.brascast.com/tv411747/tv411747/playlist.m3u8
 https://stmv4.voxtvhd.com.br/tvmz/tvmz/playlist.m3u8
 
 #EXTINF:-1 tvg-id="moviesphere.br" tvg-name="MOVIE SPHERE HD" tvg-logo="https://i.postimg.cc/MHb281jx/MOVIE-SPHERE.png" group-title="FILMES E SÉRIES 24H",MOVIE SPHERE HD
-https://stream.ads.ottera.tv/cl/261019dbb8vg1ar3as73cvj79g/1920x1080_6046040_3_f.m3u8
+https://amg00353-amg00353c29-plex-us-3205.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00353-lionsgatetvfast-moviespherebrazil-plexus/playlist.m3u8
 
 #EXTINF:-1 tvg-id="seriesclassicas.br" tvg-name="SÉRIES CLÁSSICAS HD" tvg-logo="https://i.postimg.cc/7L1FkfPr/SERIES-CLASSICAS.png" group-title="FILMES E SÉRIES 24H",SÉRIES CLÁSSICAS HD
 http://168.205.87.198:8555/live/1347/123456/307.m3u8
@@ -444,22 +438,22 @@ http://168.205.87.198:8555/live/1347/123456/307.m3u8
 https://amg00740-sofa-amg00740c7-tcl-us-7126.playouts.now.amagi.tv/1080p-pt-cc/index.m3u8
 
 #EXTINF:-1 tvg-id="Runtime" tvg-name="RUNTIME CINEMA" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME CINEMA
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7389
+https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8
 
 #EXTINF:-1 tvg-id="Runtime Ação" tvg-name="RUNTIME AÇÃO" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME AÇÃO
-http://victus.top:80/user838136/tv134381/152947
+https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8
 
 #EXTINF:-1 tvg-id="Runtime Comédia" tvg-name="RUNTIME COMÉDIA" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME COMÉDIA
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7391
+https://run-rc-br.otteravision.com/run/rc_br/rc_br_720.m3u8
 
 #EXTINF:-1 tvg-id="Runtime Família" tvg-name="RUNTIME FAMÍLIA" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME FAMÍLIA
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7387
+https://run-rufb.otteravision.com/run/rufb/rufb.m3u8
 
 #EXTINF:-1 tvg-id="Runtime Romance" tvg-name="RUNTIME ROMANCE" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME ROMANCE
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7388
+https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8
 
 #EXTINF:-1 tvg-id="Runtime Crime" tvg-name="RUNTIME CRIME" tvg-logo="https://www.runtime.tv/themes/custom/run/runtime/logo.png" group-title="FILMES E SÉRIES 24H",RUNTIME CRIME
-http://victus.top:80/user838136/tv134381/152949
+https://run-cr-br.otteravision.com/run/cr_br/cr_br_720.m3u8
 
 #EXTINF:-1 tvg-id="tvseries.br" tvg-name="TV SÉRIES HD" tvg-logo="https://i.postimg.cc/gkvCtBrH/TV-SERIES.png" group-title="FILMES E SÉRIES 24H",TV SÉRIES HD
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
@@ -559,8 +553,11 @@ http://200.194.238.229:8383/live/urbankids/playlist.m3u8
 #EXTINF:-1 tvg-id="UrbanTravel.br" tvg-name="URBAN TRAVEL HD" tvg-logo="https://i.postimg.cc/CKTR9D7b/URBAN-TRAVEL.png" group-title="CORTESIA",URBAN TRAVEL HD
 http://200.194.238.229:8383/live/urbantravel/playlist.m3u8
 
+#EXTINF:-1 tvg-id="cineplay.br" tvg-name="CINE PLAY HD" tvg-logo="https://i.postimg.cc/bwRZ6PFP/CINE-PLAY.png" group-title="CORTESIA",CINE PLAY HD
+https://painel.cineplaytv.help/live/live.m3u8
+
 #EXTINF:-1 tvg-id="adesso.br" tvg-name="ADESSO TV HD" tvg-logo="https://i.postimg.cc/SKFkwPtk/ADESSO-TV.png" group-title="CORTESIA",ADESSO TV HD
-https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/chunklist.m3u8
+https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 
 #EXTINF:-1 tvg-id="awtv.br"tvg-name="AWTV HD" tvg-logo="https://i.postimg.cc/jjHtKhGN/AWTV.png" group-title="CORTESIA",AWTV HD
 http://168.205.87.198:8555/live/1347/123456/315.m3u8
@@ -584,16 +581,16 @@ https://stream.ichibansys.com:3764/hybrid/play.m3u8
 https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="classicosdocinema.br" tvg-name="TV CLÁSSICOS DO CINEMA HD" tvg-logo="https://i.postimg.cc/YCpgWNRs/TV-CLASSICOS-DO-CINEMA.png" group-title="CORTESIA",CLÁSSICOS DO CINEMA HD
-https://live20.bozztv.com/giatvplayout7/giatv-208272/tracks-v1a1/mono.ts.m3u8
+https://srv3.zcast.com.br/classicosdocinema/classicosdocinema/playlist.m3u8
 
 #EXTINF:-1 tvg-id="tvsonata.br" tvg-name="TV SONATA HD" tvg-logo="https://i.postimg.cc/FK5YwcpJ/TV-SONATA.png" group-title="CORTESIA",TV SONATA HD
-https://video04.logicahost.com.br/isonata/isonata/chunklist_w65777454.m3u8
+https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
 
 #EXTINF:-1 tvg-id="redeutvbrasil.br" tvg-name="REDE UTV BRASIL HD" tvg-logo="https://i.postimg.cc/Wby3VTbV/REDE-UTV-BRASIL.png" group-title="CORTESIA",REDE UTV BRASIL HD
 http://168.205.87.198:8555/live/1347/123456/341.m3u8
 
 #EXTINF:-1 tvg-id="xtremetv.br" tvg-name="XTREME TV HD" tvg-logo="https://i.postimg.cc/PfBDrs0M/XTREME-TV.png" group-title="CORTESIA",XTREME TV HD
-https://video11.logicahost.com.br/xtremetv/xtremetv/chunklist_w62046357.m3u8
+https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8
 
 ##########################
 # ENTRETENIMENTO
@@ -702,19 +699,19 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7401
 ##########################
 
 #EXTINF:-1 tvg-id="BBCWorldNews.br" tvg-name="BBC NEWS" tvg-logo="https://i.postimg.cc/Jz2s24tW/BBC-NEWS.png" group-title="MUNDO",BBC NEWS
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8010
+https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Bloomberg.br" tvg-name="BLOOMBERG" tvg-logo="https://i.postimg.cc/Px1vDz6L/BLOOMBERG.png" group-title="MUNDO",BLOOMBERG
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8008
+https://www.bloomberg.com/media-manifest/streams/eu.m3u8
 
 #EXTINF:-1 tvg-id="CNNInternational.br" tvg-name="CNN INTERNACIONAL" tvg-logo="https://i.postimg.cc/LX5KbFNK/CNN-INTERNACIONAL.png" group-title="MUNDO",CNN INTERNACIONAL
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/145
 
 #EXTINF:-1 tvg-id="CNNEnEspanol.br" tvg-name="CNN ESPANHOL" tvg-logo="https://i.postimg.cc/1tXhj1J1/CNN-ESPANHOL.png" group-title="MUNDO",CNN ESPANHOL
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/141
+https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist1080p.m3u8
 
 #EXTINF:-1 tvg-id="DeutscheWelle.br" tvg-name="DW ALEMANHA" tvg-logo="https://i.postimg.cc/SsdRW4RD/TV-DW.png" group-title="MUNDO",DW ALEMANHA
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8015
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 
 #EXTINF:-1 tvg-id="Eurochannel.br" tvg-name="EURO CHANNEL" tvg-logo="https://i.postimg.cc/Bnqv7fMg/EURO-CHANNEL.png" group-title="MUNDO",EURO CHANNEL
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1229
@@ -726,16 +723,16 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8016
 https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live_408.m3u8
 
 #EXTINF:-1 tvg-id="RAI.br" tvg-name="RAI NEWS 24" tvg-logo="https://i.postimg.cc/x1NVfsp2/RAI-NEWS-24.png" group-title="MUNDO",RAI NEWS 24
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8013
+https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 
 #EXTINF:-1 tvg-id="SICInternational.br" tvg-name="SIC INTERNACIONAL" tvg-logo="https://i.postimg.cc/SsdRW4Rg/TV-SIC.png" group-title="MUNDO",SIC INTERNACIONAL
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7920
 
 #EXTINF:-1 tvg-id="TV5Monde.br" tvg-name="TV5 MONDE" tvg-logo="https://i.postimg.cc/DZ60qh0p/TV5-MONDE.png" group-title="MUNDO",TV5 MONDE
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8027
+https://702e2e484b144c71ba38bca0d41f37cd.msvdn.net/bpk-tv/TV5/default/TV5-textstream_733478913_fre=8000.m3u8
 
 #EXTINF:-1 tvg-id="TVE.br" tvg-name="TVE INTERNACIONAL" tvg-logo="https://i.postimg.cc/yxwxxJHG/TVE-ESPANHA.png" group-title="MUNDO",TVE INTERNACIONAL
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8026
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8
 
 ##########################
 # ADULTOS
