@@ -632,6 +632,10 @@ http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8
 #EXTINF:-1 tvg-id="MusicBoxBrazil.br" tvg-name="MUSIC BOX BRAZIL HD" tvg-logo="https://i.postimg.cc/L8mXNfp2/MUSIC-BOX-BRAZIL.png" group-title="ENTRETENIMENTO",MUSIC BOX BRAZIL HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1750
 
+#EXTINF:-1 tvg-id="Vintagetv.br" tvg-name="VINTAGE TV HD" tvg-logo="https://i.postimg.cc/t4h9kzJZ/VINTAGE-TV.png" group-title="ENTRETENIMENTO",VINTAGE TV HD HD
+https://video01.brascast.com/rogerio7271/rogerio7271/playlist.m3u8
+
+
 ##########################
 # INFANTIL E DESENHOS 24H
 ##########################
