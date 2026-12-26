@@ -150,7 +150,7 @@ http://45.185.15.154:9080/stream/21/index.m3u8
 http://138.204.86.4:8080/HBO_EXTREME_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="Megapix.br" tvg-name="MEGAPIX HD" tvg-logo="https://i.postimg.cc/5yRMpKFZ/MEGAPIX.png" group-title="FILMES",MEGAPIX HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/588
+http://dorencdn.online:80/live/43663121/43491296/113159.m3u8
 
 #EXTINF:-1 tvg-id="mytimemovienetworkbrasil.br" tvg-name="MYTIME MOVIE NETWORK BRASIL HD" tvg-logo="https://i.postimg.cc/Xqz0x1Cn/MY%20TIME%20MOVIE%20NETWORK.png" group-title="FILMES",MYTIME NETWORK BRASIL HD
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist720p.m3u8
@@ -159,7 +159,7 @@ https://appletree-mytime-samsungbrazil.amagi.tv/playlist720p.m3u8
 http://138.204.86.4:8080/SPACE_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="StudioUniversal.br" tvg-name="STUDIO UNIVERSAL HD" tvg-logo="https://i.postimg.cc/CL9gqt0R/STUDIO%20UNIVERSAL.png" group-title="FILMES",STUDIO UNIVERSAL HD
-http://victus.top:80/user838136/tv134381/153289
+http://dorencdn.online:80/live/43663121/43491296/18040.m3u8
 
 #EXTINF:-1 tvg-id="TCM.br" tvg-name="TCM HD" tvg-logo="https://i.postimg.cc/dtgYyXFZ/TCM.png" group-title="FILMES",TCM HD
 http://138.204.86.4:8080/TCM_HD/index.m3u8
@@ -749,7 +749,7 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9446.m3u8
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1134352.m3u8
 
 #EXTINF:-1 tvg-id="SextremeBrazil.br" tvg-name="SEXTREME HD" tvg-logo="https://i.postimg.cc/ZKWm0mG5/SEXTREME.png" group-title="ADULTOS",SEXTREME HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/775
+http://dorencdn.online:80/live/43663121/43491296/2176613.m3u8
 
 #EXTINF:-1 tvg-id="Venus.br" tvg-name="VENUS SD" tvg-logo="https://i.postimg.cc/ydSKw8wc/VENUS.png" group-title="ADULTOS",VENUS SD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9447.ts
