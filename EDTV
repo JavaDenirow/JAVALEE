@@ -5,7 +5,7 @@
 ##########################
 
 #EXTINF:-1 tvg-id="GloboRio.br" tvg-name="TV GLOBO RJ HD" tvg-logo="https://i.postimg.cc/bwbY4src/TV-GLOBO-RJ.png" group-title="CANAIS ABERTOS",TV GLOBO RJ HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1054
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168920.m3u8
 
 #EXTINF:-1 tvg-id="TVRioSul.br" tvg-name="TV RIO SUL RJ HD" tvg-logo="https://i.postimg.cc/cLYNMm4Z/TV-RIO-SUL.png" group-title="CANAIS ABERTOS",TV RIO SUL RJ HD
 http://gerenciar.vivatele.com:80/viva_padrao/viva2384/1.m3u8
@@ -17,7 +17,7 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/428
 http://168.205.87.198:8555/live/1347/123456/282.m3u8
 
 #EXTINF:-1 tvg-id="GloboBeloHorizonte.br" tvg-name="TV INTEGRAÇÃO JF HD" tvg-logo="https://i.postimg.cc/y89zXPYC/TV%20INTEGRA%C3%87%C3%83O%20JF.png" group-title="CANAIS ABERTOS",TV INTEGRAÇÃO JF HD  
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1109
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169040.m3u8
 
 #EXTINF:-1 tvg-id="GloboBeloHorizonte.br" tvg-name="TV INTEGRAÇÃO JF 2 HD" tvg-logo="https://i.postimg.cc/y89zXPYC/TV%20INTEGRA%C3%87%C3%83O%20JF.png" group-title="CANAIS ABERTOS",TV INTEGRAÇÃO JF 2 HD  
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1110
@@ -35,7 +35,7 @@ http://168.205.87.198:8555/live/1347/123456/276.m3u8
 http://79.127.238.228:14298
 
 #EXTINF:-1 tvg-id="RecordTVRio.br" tvg-name="RECORD RJ HD" tvg-logo="https://i.postimg.cc/ZKWm0m1G/RECORD%20RJ.png" group-title="CANAIS ABERTOS",RECORD RJ HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/733
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/106095.m3u8
 
 #EXTINF:-1 tvg-id="RecordTVRio.br" tvg-name="RECORD RJ HD 2" tvg-logo="https://i.postimg.cc/ZKWm0m1G/RECORD%20RJ.png" group-title="CANAIS ABERTOS",RECORD RJ HD 2
 http://gerenciar.vivatele.com:80/viva_padrao/viva2384/13.m3u8
@@ -386,10 +386,10 @@ http://138.204.86.4:8080/ANIMAL_PLANET_HD/index.m3u8
 http://170.83.16.50/DISCOVERY_CHANNEL/index.m3u8
 
 #EXTINF:-1 tvg-id="HistoryChannel.br" tvg-name="HISTORY CHANNEL HD" tvg-logo="https://i.postimg.cc/BbVGN71w/HISTORY.png" group-title="DOCUMENTÁRIOS",HISTORY HD
-http://138.204.86.4:8080/HISTORY_HD/index.m3u8
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/304496.m3u8
 
 #EXTINF:-1 tvg-id="History2.br" tvg-name="HISTORY 2 HD" tvg-logo="https://i.postimg.cc/vTNdX26P/HISTORY%202.png" group-title="DOCUMENTÁRIOS",HISTORY 2 HD
-http://138.204.86.4:8080/H2_HD/index.m3u8
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/304501.m3u8
 
 #EXTINF:-1 tvg-id="ID.br" tvg-name="ID - INVESTIGAÇÃO DISCOVERY HD" tvg-logo="https://i.postimg.cc/RFGmJZCV/DISCOVERY-INVESTIGACAO.png" group-title="DOCUMENTÁRIOS"",ID - INVESTIGAÇÃO DISCOVERY HD
 http://138.204.86.4:8080/ID_HD/index.m3u8
@@ -743,19 +743,22 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8
 ##########################
 
 #EXTINF:-1 tvg-id="PlayboyTV.br" tvg-name="PLAYBOY TV HD" tvg-logo="https://i.postimg.cc/rpM12f4M/PLAYBOY-TV.png" group-title="ADULTOS",PLAYBOY TV HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/661
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9446.m3u8
 
 #EXTINF:-1 tvg-id="SexyHot.br" tvg-name="SEXY HOT HD" tvg-logo="https://i.postimg.cc/hPXnhnkG/SEXY-HOT.png" group-title="ADULTOS",SEXY HOT HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/777
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1134352.m3u8
 
 #EXTINF:-1 tvg-id="SextremeBrazil.br" tvg-name="SEXTREME HD" tvg-logo="https://i.postimg.cc/ZKWm0mG5/SEXTREME.png" group-title="ADULTOS",SEXTREME HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/775
 
 #EXTINF:-1 tvg-id="Venus.br" tvg-name="VENUS SD" tvg-logo="https://i.postimg.cc/ydSKw8wc/VENUS.png" group-title="ADULTOS",VENUS SD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/984
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9447.ts
 
 #EXTINF:-1 tvg-id="SexPriveBrasileirinhas.br" tvg-name="SEXY PRIVE HD" tvg-logo="https://i.postimg.cc/DZ3LX8QH/SEXY-PRIVE.png" group-title="ADULTOS",SEXY PRIVE HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/772
+
+#EXTINF:-1 tvg-id="brasileirinhas.br" tvg-name="BRASILEIRINHAS HD" tvg-logo="https://i.postimg.cc/ZnFf3LL8/BRASILEIRINHAS.png" group-title="ADULTOS",BRASILEIRINHAS HD
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2410438.ts
 
 #EXTINF:-1 tvg-id="Only Fans" tvg-name="ONLYFANS" tvg-logo="https://i.postimg.cc/WzYq11X2/ONLY-FANS.png" group-title="ADULTOS",ONLYFANS
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/6527
