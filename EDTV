@@ -7,9 +7,6 @@
 #EXTINF:-1 tvg-id="GloboRio.br" tvg-name="TV GLOBO RJ HD" tvg-logo="https://i.postimg.cc/bwbY4src/TV-GLOBO-RJ.png" group-title="CANAIS ABERTOS",TV GLOBO RJ HD
 http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168920.m3u8
 
-#EXTINF:-1 tvg-id="TVRioSul.br" tvg-name="TV RIO SUL RJ HD" tvg-logo="https://i.postimg.cc/cLYNMm4Z/TV-RIO-SUL.png" group-title="CANAIS ABERTOS",TV RIO SUL RJ HD
-http://gerenciar.vivatele.com:80/viva_padrao/viva2384/1.m3u8
-
 #EXTINF:-1 tvg-id="GloboSaoPaulo.br" tvg-name="TV GLOBO SP HD" tvg-logo="https://i.postimg.cc/ZqSYm4Bw/TV-GLOBO-SP.png" group-title="CANAIS ABERTOS",TV GLOBO SP HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/428
 
@@ -23,10 +20,10 @@ http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169040.m3u8
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1110
 
 #EXTINF:-1 tvg-id="BandRJ.br" tvg-name="BAND RJ HD" tvg-logo="https://i.postimg.cc/zfC85k9F/BAND-RJ-2.png" group-title="CANAIS ABERTOS",BAND RJ HD 
-http://gerenciar.vivatele.com:80/viva_padrao/viva2384/3.m3u8
+http://gerenciar.vivatele.com:80/viva_padrao/viva2384/1.m3u8
 
 #EXTINF:-1 tvg-id="BandRJ.br" tvg-name="BAND RJ HD 2" tvg-logo="https://i.postimg.cc/zfC85k9F/BAND-RJ-2.png" group-title="CANAIS ABERTOS",BAND RJ HD 2
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/20524.m3u8
+http://gerenciar.vivatele.com:80/viva_padrao/viva2384/3.m3u8
 
 #EXTINF:-1 tvg-id="BandMinas.br" tvg-name="BAND MG HD" tvg-logo="https://i.postimg.cc/WzzzRMQS/BAND-MINAS.png" group-title="CANAIS ABERTOS",BAND MG HD
 http://168.205.87.198:8555/live/1347/123456/276.m3u8
@@ -53,7 +50,7 @@ http://168.205.87.198:8555/live/1340/123456/291.m3u8
 http://victus.top:80/user838136/tv134381/153181
 
 #EXTINF:-1 tvg-id="SBTSaoPaulo.br" tvg-name="SBT SP HD" tvg-logo="https://i.postimg.cc/281Y3Ys8/SBT.png" group-title="CANAIS ABERTOS",SBT SP HD
-http://victus.top:80/user838136/tv134381/153843
+http://138.204.86.4:8080/SBT_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeTVRioDeJaneiro.br" tvg-name="REDE TV RJ HD" tvg-logo="https://i.postimg.cc/VLJw5wx8/REDE%20TV.png" group-title="CANAIS ABERTOS",REDE TV RJ HD
 http://168.205.87.198:8555/live/1347/123456/289.m3u8
@@ -62,7 +59,7 @@ http://168.205.87.198:8555/live/1347/123456/289.m3u8
 http://gerenciar.vivatele.com:80/viva_padrao/viva2384/16.m3u8
 
 #EXTINF:-1 tvg-id="RedeTVSaoPaulo.br" tvg-name="REDE TV SP HD" tvg-logo="https://i.postimg.cc/VLJw5wx8/REDE%20TV.png" group-title="CANAIS ABERTOS",REDE TV SP HD
-http://victus.top:80/user838136/tv134381/152523
+http://138.204.86.4:8080/REDE_TV_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="REDE BRASIL HD" tvg-logo="https://i.postimg.cc/SNn4j4Bp/REDE%20BRASIL.png" group-title="CANAIS ABERTOS",REDE BRASIL HD
 http://138.204.86.4:8080/REDE_BRASIL_HD/index.m3u8
@@ -77,7 +74,7 @@ http://victus.top:80/user838136/tv134381/152553
 https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Cultura.br" tvg-name="TV CULTURA HD" tvg-logo="https://i.postimg.cc/W1rP6npK/TV%20CULTURA.png" group-title="CANAIS ABERTOS",TV CULTURA HD
-https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+http://138.204.86.4:8080/TV_CULTURA_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="centraltv.br" tvg-name="CENTRAL TV HD" tvg-logo="https://i.postimg.cc/0Q9xNwvk/CENTRAL-TV.png" group-title="CANAIS ABERTOS",CENTRAL TV HD
 https://cdn.mbcbrasil.tv.br/rctv_web/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
@@ -117,7 +114,7 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/78
 
 #EXTINF:-1 tvg-id="Cinemax.br" tvg-name="CINEMAX HD" tvg-logo="https://i.postimg.cc/Hx3m8kWD/CINEMAX.png" group-title="FILMES",CINEMAX HD
-http://45.185.15.154:9080/stream/24/index.m3u8
+http://138.204.86.4:8080/CINEMAX/index.m3u8
 
 #EXTINF:-1 tvg-id="Curta.br" tvg-name="CURTA" tvg-logo="https://i.postimg.cc/xCgQN1jn/CURTA.png" group-title="FILMES",CURTA
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/194
@@ -183,17 +180,17 @@ http://45.185.15.154:9080/stream/29/index.m3u8
 http://45.185.15.154:9080/stream/64/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT.br" tvg-name="TNT HD" tvg-logo="https://i.postimg.cc/s2dMbSmx/TNT.png" group-title="FILMES",TNT HD
-http://79.127.238.228:14629
+http://138.204.86.4:8080/TNT_HD/index.m3u8
 
 ##########################
 # SÉRIES
 ##########################
 
 #EXTINF:-1 tvg-id="AAndE.br" tvg-name="A&E HD" tvg-logo="https://i.postimg.cc/g0Fmf7tC/A-E.png" group-title="SÉRIES",A&E HD
-http://79.127.238.228:14551
+http://138.204.86.4:8080/AE_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN HD" tvg-logo="https://i.postimg.cc/jjHtKhGz/AXN.png" group-title="SÉRIES",AXN HD
-http://79.127.238.228:14563
+http://138.204.86.4:8080/AXN_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="TNTSeries.br" tvg-name="TNT SÉRIES HD" tvg-logo="https://i.postimg.cc/tgQs8PkT/TNT-SERIES.png" group-title="SÉRIES",TNT SÉRIES HD
 http://138.204.86.4:8080/TNT_SERIES/index.m3u8
@@ -211,10 +208,10 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1713
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/568
 
 #EXTINF:-1 tvg-id="SonyHD.br" tvg-name="SONY CHANNEL HD" tvg-logo="https://i.postimg.cc/yYDKWKMx/SONY%20CHANNEL.png" group-title="SÉRIES",SONY CHANNEL HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/91
+http://138.204.86.4:8080/SONY_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyMoviesBrazil.br" tvg-name="SONY MOVIES HD" tvg-logo="https://i.postimg.cc/wT1z3zCR/SONY-MOVIES.png" group-title="SÉRIES",SONY MOVIES HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1755
+http://138.204.86.4:8080/SONY_MOVIES/index.m3u8
 
 #EXTINF:-1 tvg-id="Sony Classicas" tvg-name="SONY ONE CLÁSSICAS HD" tvg-logo="https://i.postimg.cc/26zxRSgk/SONY-ONE.png" group-title="SÉRIES",SONY ONE CLÁSSICAS HD
 https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/3000.m3u8
@@ -223,7 +220,7 @@ https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/3000.m3u8
 https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WarnerChannel.br" tvg-name="WARNER CHANNEL HD" tvg-logo="https://i.postimg.cc/W4vc9kh1/WARNER.png" group-title="SÉRIES"",WARNER CHANNEL HD
-http://79.127.238.228:14647
+http://138.204.86.4:8080/WARNER_HD/index.m3u8
 
 ##########################
 # ESPORTES
@@ -242,16 +239,16 @@ http://45.185.15.154:9080/stream/14/index.m3u8
 http://45.185.15.154:9080/stream/31/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPNBrasil.br" tvg-name="ESPN HD" tvg-logo="https://i.postimg.cc/0jQsY1rz/ESPN.png" group-title="ESPORTES",ESPN HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/282
+http://138.204.86.4:8080/ESPN_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN2.br" tvg-name="ESPN 2 HD" tvg-logo="https://i.postimg.cc/gJ4pL2ch/ESPN%202.png" group-title="ESPORTES",ESPN 2 HD
-http://victus.top:80/user838136/tv134381/152485
+http://138.204.86.4:8080/ESPN2_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN3.br" tvg-name="ESPN 3 HD" tvg-logo="https://i.postimg.cc/xCgQN1jM/ESPN%203.png" group-title="ESPORTES",ESPN 3 HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/276
+http://138.204.86.4:8080/ESPN3_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN4.br" tvg-name="ESPN 4 HD" tvg-logo="https://i.postimg.cc/Y987LC2Q/ESPN%204.png" group-title="ESPORTES",ESPN 4 HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/321
+http://138.204.86.4:8080/ESPN4_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN5.br" tvg-name="ESPN 5 HD" tvg-logo="https://i.postimg.cc/G2zRTm3k/ESPN%205.png" group-title="ESPORTES",ESPN 5 HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/315
@@ -386,10 +383,10 @@ http://138.204.86.4:8080/ANIMAL_PLANET_HD/index.m3u8
 http://170.83.16.50/DISCOVERY_CHANNEL/index.m3u8
 
 #EXTINF:-1 tvg-id="HistoryChannel.br" tvg-name="HISTORY CHANNEL HD" tvg-logo="https://i.postimg.cc/BbVGN71w/HISTORY.png" group-title="DOCUMENTÁRIOS",HISTORY HD
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/304496.m3u8
+http://138.204.86.4:8080/HISTORY_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="History2.br" tvg-name="HISTORY 2 HD" tvg-logo="https://i.postimg.cc/vTNdX26P/HISTORY%202.png" group-title="DOCUMENTÁRIOS",HISTORY 2 HD
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/304501.m3u8
+http://138.204.86.4:8080/H2_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="ID.br" tvg-name="ID - INVESTIGAÇÃO DISCOVERY HD" tvg-logo="https://i.postimg.cc/RFGmJZCV/DISCOVERY-INVESTIGACAO.png" group-title="DOCUMENTÁRIOS"",ID - INVESTIGAÇÃO DISCOVERY HD
 http://138.204.86.4:8080/ID_HD/index.m3u8
@@ -466,7 +463,7 @@ https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 http://victus.top:80/user838136/tv134381/153851
 
 #EXTINF:-1 tvg-id="Arte1.br" tvg-name="ARTE 1 HD" tvg-logo="https://i.postimg.cc/GpFdrjZ4/ARTE1.png" group-title="VARIEDADES",ARTE 1 HD
-http://victus.top:80/user838136/tv134381/153339
+http://138.204.86.4:8080/ARTE_1/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryHomeAndHealth.br" tvg-name="DISCOVERY HOME & HEALTH HD" tvg-logo="https://i.postimg.cc/MTtwfpZ6/DISCOVERY-H-H.png" group-title="VARIEDADES",DISCOVERY HOME & HEALTH HD
 http://victus.top:80/user838136/tv134381/153787
@@ -475,7 +472,7 @@ http://victus.top:80/user838136/tv134381/153787
 http://victus.top:80/user838136/tv134381/153837
 
 #EXTINF:-1 tvg-id="FishTV.br" tvg-name="FISH TV" tvg-logo="https://i.postimg.cc/gjJWVbrL/FISH%20TV.png" group-title="VARIEDADES",FISH TV
-http://victus.top:80/user838136/tv134381/153353
+http://138.204.86.4:8080/FISH_TV_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="FoodNetwork.br" tvg-name="FOOD NETWORK HD" tvg-logo="https://i.postimg.cc/3NRTXQWm/FOOD%20NETWORK.png" group-title="VARIEDADES",FOOD NETWORK HD
 http://victus.top:80/user838136/tv134381/153363
@@ -496,7 +493,7 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1621
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/582
 
 #EXTINF:-1 tvg-id="TLC.br" tvg-name="TLC HD" tvg-logo="https://i.postimg.cc/3JzTv6hL/TLC.png" group-title="VARIEDADES",TLC HD
-http://79.127.238.228:14433
+http://138.204.86.4:8080/TLC_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="TNTNovelas.br" tvg-name="TNT NOVELAS HD" tvg-logo="https://i.postimg.cc/NfZcHVtJ/TNT%20NOVELAS.png" group-title="VARIEDADES",TNT NOVELAS HD
 http://138.204.86.4:8080/TNT_NOVELAS/index.m3u8
