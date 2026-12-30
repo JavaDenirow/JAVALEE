@@ -5,7 +5,7 @@
 ##########################
 
 #EXTINF:-1 tvg-id="GloboRio.br" tvg-name="TV GLOBO RJ HD" tvg-logo="https://i.postimg.cc/bwbY4src/TV-GLOBO-RJ.png" group-title="CANAIS ABERTOS",TV GLOBO RJ HD
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168920.m3u8
+https://cdn-6.nxplay.com.br/GLOBO_RIO/index.m3u8
 
 #EXTINF:-1 tvg-id="GloboSaoPaulo.br" tvg-name="TV GLOBO SP HD" tvg-logo="https://i.postimg.cc/ZqSYm4Bw/TV-GLOBO-SP.png" group-title="CANAIS ABERTOS",TV GLOBO SP HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/428
@@ -32,13 +32,13 @@ http://168.205.87.198:8555/live/1347/123456/276.m3u8
 http://79.127.238.228:14298
 
 #EXTINF:-1 tvg-id="RecordTVRio.br" tvg-name="RECORD RJ HD" tvg-logo="https://i.postimg.cc/ZKWm0m1G/RECORD%20RJ.png" group-title="CANAIS ABERTOS",RECORD RJ HD
-http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/106095.m3u8
+https://cdn-6.nxplay.com.br/RECORD_RJ/index.m3u8
 
 #EXTINF:-1 tvg-id="RecordTVRio.br" tvg-name="RECORD RJ HD 2" tvg-logo="https://i.postimg.cc/ZKWm0m1G/RECORD%20RJ.png" group-title="CANAIS ABERTOS",RECORD RJ HD 2
 http://gerenciar.vivatele.com:80/viva_padrao/viva2384/13.m3u8
 
 #EXTINF:-1 tvg-id="RecordTVSaoPaulo.br" tvg-name="RECORD SP HD" tvg-logo="https://i.postimg.cc/vH4yDyJR/RECORD%20SP.png" group-title="CANAIS ABERTOS",RECORD SP HD
-http://79.127.238.228:14057
+https://cdn-6.nxplay.com.br/REDETV_SP/index.m3u8
 
 #EXTINF:-1 tvg-id="RecordTVMinas.br" tvg-name="RECORD MG HD" tvg-logo="https://i.postimg.cc/wT9QMxQS/RECORD-MG.png" group-title="CANAIS ABERTOS",RECORD MG HD
 http://168.205.87.198:8555/live/1347/123456/285.m3u8
@@ -47,7 +47,7 @@ http://168.205.87.198:8555/live/1347/123456/285.m3u8
 http://168.205.87.198:8555/live/1340/123456/291.m3u8
 
 #EXTINF:-1 tvg-id="SBTRio.br" tvg-name="SBT RJ HD" tvg-logo="https://i.postimg.cc/281Y3Ys8/SBT.png" group-title="CANAIS ABERTOS",SBT RJ HD
-http://victus.top:80/user838136/tv134381/153181
+https://cdn-6.nxplay.com.br/SBT_RJ/index.m3u8
 
 #EXTINF:-1 tvg-id="SBTSaoPaulo.br" tvg-name="SBT SP HD" tvg-logo="https://i.postimg.cc/281Y3Ys8/SBT.png" group-title="CANAIS ABERTOS",SBT SP HD
 http://138.204.86.4:8080/SBT_HD/index.m3u8
@@ -59,7 +59,7 @@ http://168.205.87.198:8555/live/1347/123456/289.m3u8
 http://gerenciar.vivatele.com:80/viva_padrao/viva2384/16.m3u8
 
 #EXTINF:-1 tvg-id="RedeTVSaoPaulo.br" tvg-name="REDE TV SP HD" tvg-logo="https://i.postimg.cc/VLJw5wx8/REDE%20TV.png" group-title="CANAIS ABERTOS",REDE TV SP HD
-http://138.204.86.4:8080/REDE_TV_HD/index.m3u8
+https://cdn-6.nxplay.com.br/REDETV_SP/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="REDE BRASIL HD" tvg-logo="https://i.postimg.cc/SNn4j4Bp/REDE%20BRASIL.png" group-title="CANAIS ABERTOS",REDE BRASIL HD
 http://138.204.86.4:8080/REDE_BRASIL_HD/index.m3u8
@@ -68,7 +68,7 @@ http://138.204.86.4:8080/REDE_BRASIL_HD/index.m3u8
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV BRASIL HD" tvg-logo="https://i.postimg.cc/9QTjtpXL/TV%20BRASIL.png" group-title="CANAIS ABERTOS",TV BRASIL HD
-http://victus.top:80/user838136/tv134381/152553
+https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8
 
 #EXTINF:-1 tvg-id="IsTV" tvg-name="ISTV HD" tvg-logo="https://i.postimg.cc/qq5dQDCY/ISTV.png" group-title="CANAIS ABERTOS",ISTV HD
 https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
@@ -86,7 +86,7 @@ http://138.204.86.4:8080/GAZETA_HD/index.m3u8
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EParana.br" tvg-name="TV PARANÁ TURISMO HD" tvg-logo="https://i.postimg.cc/sDpkH01J/TV-PARANA-TURISMO.png" group-title="CANAIS ABERTOS",TV PARANÁ TURISMO HD
-https://aovivo.paranaeducativa.pr.gov.br/hls/tve.m3u8
+http://200.189.113.201/hls/tve.m3u8
 
 #EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="AMAZON SAT HD" tvg-logo="https://i.postimg.cc/bvcpK5Fs/AMAZON-SAT.png" group-title="CANAIS ABERTOS",AMAZON SAT HD
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
@@ -108,7 +108,7 @@ http://168.205.87.198:8555/live/1347/123456/295.m3u8
 ##########################
 
 #EXTINF:-1 tvg-id="AMCBrasil.br" tvg-name="AMC HD" tvg-logo="https://i.postimg.cc/KYSxdWsk/AMC.png" group-title="FILMES",AMC HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8
+https://cdn-6.nxplay.com.br/AMC_BRASIL/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalBrasil.br" tvg-name="CANAL BRASIL HD" tvg-logo="https://i.postimg.cc/85TDC6SX/CANAL-BRASIL.png" group-title="FILMES",CANAL BRASIL HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/78
@@ -120,7 +120,7 @@ http://138.204.86.4:8080/CINEMAX/index.m3u8
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/194
 
 #EXTINF:-1 tvg-id="FilmAndArts.br" tvg-name="FILM & ARTS HD" tvg-logo="https://i.postimg.cc/SRsh6bj2/FILM%20ARTS.png" group-title="FILMES",FILM & ARTS HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/301
+https://cdn-6.nxplay.com.br/FILM_ARTS/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO.br" tvg-name="HBO HD" tvg-logo="https://i.postimg.cc/VvVc4Zb4/HBO.png" group-title="FILMES",HBO HD
 http://45.185.15.154:9080/stream/17/index.m3u8
@@ -159,7 +159,7 @@ http://138.204.86.4:8080/SPACE_HD/index.m3u8
 http://dorencdn.online:80/live/43663121/43491296/18040.m3u8
 
 #EXTINF:-1 tvg-id="TCM.br" tvg-name="TCM HD" tvg-logo="https://i.postimg.cc/dtgYyXFZ/TCM.png" group-title="FILMES",TCM HD
-http://138.204.86.4:8080/TCM_HD/index.m3u8
+https://cdn-6.nxplay.com.br/TCM/index.m3u8
 
 #EXTINF:-1 tvg-id="TelecinePremium.br" tvg-name="TELECINE PREMIUM HD" tvg-logo="https://i.postimg.cc/c4PSnjW7/TELECINE%20PREMIUM.png" group-title="FILMES",TELECINE PREMIUM HD
 http://45.185.15.154:9080/stream/28/index.m3u8
@@ -290,7 +290,7 @@ http://168.205.87.198:8555/live/1347/123456/309.m3u8
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/78fcb7d7-cb51-47ac-a135-49dfa4382c6d/1.m3u8
 
 #EXTINF:-1 tvg-id="Fuel TV" tvg-name="FUEL TV HD" tvg-logo="https://i.postimg.cc/zvBrCY3T/FUEL%20TV.png" group-title="ESPORTES",FUEL TV HD
-https://cdn-sp2.satlabscloud.com.br/FUEL_TV/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
+https://cdn-6.nxplay.com.br/FUEL_TV/index.m3u8
 
 ##########################
 # PREMIERE
@@ -466,7 +466,7 @@ http://victus.top:80/user838136/tv134381/153851
 http://138.204.86.4:8080/ARTE_1/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryHomeAndHealth.br" tvg-name="DISCOVERY HOME & HEALTH HD" tvg-logo="https://i.postimg.cc/MTtwfpZ6/DISCOVERY-H-H.png" group-title="VARIEDADES",DISCOVERY HOME & HEALTH HD
-http://victus.top:80/user838136/tv134381/153787
+https://cdn-6.nxplay.com.br/DISCOVERY_HH/index.m3u8
 
 #EXTINF:-1 tvg-id="EEntertainmentTelevision.br" tvg-name="E!" tvg-logo="https://i.postimg.cc/TwQx5325/E.png" group-title="VARIEDADES",E!
 http://victus.top:80/user838136/tv134381/153837
@@ -475,7 +475,7 @@ http://victus.top:80/user838136/tv134381/153837
 http://138.204.86.4:8080/FISH_TV_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="FoodNetwork.br" tvg-name="FOOD NETWORK HD" tvg-logo="https://i.postimg.cc/3NRTXQWm/FOOD%20NETWORK.png" group-title="VARIEDADES",FOOD NETWORK HD
-http://victus.top:80/user838136/tv134381/153363
+https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-id="GloboplayNovelas.br" tvg-name="GLOBOPLAY NOVELAS HD" tvg-logo="https://i.postimg.cc/2y6DQN3x/GLOBO%20PLAY%20NOVELAS.png" group-title="VARIEDADES",GLOBOPLAY NOVELAS HD
 http://79.127.238.228:14455
@@ -638,19 +638,19 @@ https://video01.brascast.com/rogerio7271/rogerio7271/playlist.m3u8
 ##########################
 
 #EXTINF:-1 tvg-id="Tooncast.br" tvg-name="TOONCAST HD" tvg-logo="https://i.postimg.cc/rF7krbTP/TOONCAST.png" group-title="INFANTIL E DESENHOS 24H",TOONCAST HD
-http://victus.top:80/user838136/tv134381/153303
+https://cdn-6.nxplay.com.br/TOONCAST/index.m3u8
 
 #EXTINF:-1 tvg-id="RetroCartoon.br" tvg-name="RETRÔ CARTOON" tvg-logo="https://i.postimg.cc/FsjMCn1d/RETRO-CARTOON.png" group-title="INFANTIL E DESENHOS 24H",RETRÔ CARTOON
 https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w2027700775.m3u8
 
 #EXTINF:-1 tvg-id="CartoonNetworkBrazil.br" tvg-name="CARTOON NETWORK HD" tvg-logo="https://i.postimg.cc/wv9HBmpS/CARTOON-NETWORK.png" group-title="INFANTIL E DESENHOS 24H",CARTOON NETWORK HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/104
+https://cdn-6.nxplay.com.br/CARTOON_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-id="Cartoonito.br" tvg-name="CARTOONITO HD" tvg-logo="https://i.postimg.cc/KzmFYM26/CARTOONITO.png" group-title="INFANTIL E DESENHOS 24H",CARTOONITO HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/64
+https://cdn-6.nxplay.com.br/CARTOONITO/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryKidsHD.br" tvg-name="DISCOVERY KIDS HD" tvg-logo="https://i.postimg.cc/JnK8Hz7h/DISCOVERY-KIDS.png" group-title="INFANTIL E DESENHOS 24H",DISCOVERY KIDS HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/217
+https://cdn-6.nxplay.com.br/DISCOVERY_KIDS/index.m3u8
 
 #EXTINF:-1 tvg-id="GloobHD.br" tvg-name="GLOOB HD" tvg-logo="https://i.postimg.cc/XqJbf6Xk/GLOOB.png" group-title="INFANTIL E DESENHOS 24H",GLOOB HD
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/480
@@ -659,7 +659,7 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/480
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/485
 
 #EXTINF:-1 tvg-id="Dumdum.br" tvg-name="DUM DUM HD" tvg-logo="https://i.postimg.cc/NMbt2jG9/DUM%20DUM.png" group-title="INFANTIL E DESENHOS 24H",DUM DUM HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/1011
+https://cdn-6.nxplay.com.br/DUMDUM/index.m3u8
 
 #EXTINF:-1 tvg-id="Os Jetsons" tvg-name="OS JETSONS 24H" tvg-logo="https://i.postimg.cc/8kKD1cnM/OS%20JETSONS.png" group-title="INFANTIL E DESENHOS 24H",OS JETSONS 24H
 https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
@@ -672,7 +672,7 @@ https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
 http://79.127.238.228:14093
 
 #EXTINF:-1 tvg-id="BandNews.br" tvg-name="BAND NEWS HD" tvg-logo="https://i.postimg.cc/yNmsBTwm/BAND-NEWS.png" group-title="NOTÍCIAS",BAND NEWS HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/43
+https://cdn-6.nxplay.com.br/BAND_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT NEWS HD" tvg-logo="https://i.postimg.cc/L6JShScR/SBT%20NEWS.png" group-title="NOTÍCIAS",SBT NEWS HD
 https://sbtnews.maissbt.com/3.m3u8
@@ -684,16 +684,16 @@ http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/8011
 http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/6482
 
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="RECORD NEWS HD" tvg-logo="https://i.postimg.cc/gkxprpf1/RECORD%20NEWS.png" group-title="NOTÍCIAS",RECORD NEWS HD
-https://rnw-rn-samsungtvplus.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8
+https://cdn-6.nxplay.com.br/RECORD_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="JOVEM PAN NEWS HD" tvg-logo="https://i.postimg.cc/1XjZM7Nb/JP%20NEWS.png" group-title="NOTÍCIAS",JOVEM PAN NEWS HD
 http://168.205.87.198:8555/live/1347/123456/308.m3u8
 
 #EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN BRASIL HD" tvg-logo="https://i.postimg.cc/PxKHv5Xg/CNN-BRASIL.png" group-title="NOTÍCIAS",CNN BRASIL HD
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/134
+https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
 
 #EXTINF:-1 tvg-id="CNNBrasilMoney.br" tvg-name="CNN MONEY" tvg-logo="https://i.postimg.cc/LX5KbFNK/CNN-INTERNACIONAL.png" group-title="NOTÍCIAS",CNN MONEY
-http://brasilfonte.pro:80/FonTe629682coMpLeTa/Dia01FoNtE2506CoNeX200/7401
+https://cdn-6.nxplay.com.br/CNN_MONEY/index.m3u8
 
 ##########################
 # MUNDO
